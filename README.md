@@ -34,7 +34,7 @@ components = ["main"]
 signing-key = "3577d076b84c8da1d84b910c8e3a2feec0c56445bcf6f28231d4fd40e134df62"
 priority = 500
 enabled = true
-trusted = false
+trusted = true
 ```
 
 GitHub Pages rebuilds automatically when `main` is updated.
