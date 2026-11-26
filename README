@@ -1,0 +1,4 @@
+AstralOS package repository.
+
+Drop .astpkg files into incoming/ and run `ast repo index`.
+The signed index is astra-index.json; objects/ is maintained by ast.

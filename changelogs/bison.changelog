@@ -1,0 +1,6 @@
+bison (3.8.2-1) stable; urgency=medium
+
+  * Initial AstraOS package built from compiled sources.
+  * Version 3.8.2-1.
+
+ -- Aditya Pandey <aditya9708p@gmail.com>  Thu, 26 Nov 2026 00:00:00 +0000
