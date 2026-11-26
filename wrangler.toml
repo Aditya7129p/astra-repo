@@ -4,3 +4,7 @@ compatibility_date = "2026-11-27"
 
 # Serve the repository as immutable static assets.
 assets = { directory = "./public", binding = "ASSETS" }
+
+[[r2_buckets]]
+binding = "REPO"
+bucket_name = "astra-repo"
