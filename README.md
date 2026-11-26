@@ -21,3 +21,29 @@ trusted = false
 ```
 
 Deploy with `npm install && npx wrangler deploy`.
+
+## Auto-deploy on repository updates
+
+The Worker exposes a GitHub webhook endpoint at `/deploy`. On a push to `main`
+it triggers a new Cloudflare Pages deployment.
+
+Set the secrets once (from this repository):
+
+```bash
+npx wrangler secret put GITHUB_WEBHOOK_SECRET
+npx wrangler secret put CLOUDFLARE_API_TOKEN
+npx wrangler secret put CLOUDFLARE_ACCOUNT_ID
+npx wrangler secret put PAGES_PROJECT
+```
+
+The API token needs `Account → Cloudflare Pages → Edit` and
+`Account → Account Settings → Read`.
+
+In GitHub, add a webhook:
+
+- Payload URL: `https://astra-repo.aditya7129p.workers.dev/deploy`
+- Content type: `application/json`
+- Secret: the same value as `GITHUB_WEBHOOK_SECRET`
+- Events: **Just the push event**
+
+Deploy the Worker with `npm install && npx wrangler deploy`.
