@@ -1,5 +1,5 @@
 name = "astra-repo"
-main = "src/index.js"
+main = "worker.js"
 compatibility_date = "2026-11-27"
 
 # Serve the repository as immutable static assets.
