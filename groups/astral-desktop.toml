@@ -1,0 +1,91 @@
+name = "astral-desktop"
+version = "4.20.0-1"
+description = "AstralOS Xfce 4.20 desktop environment"
+
+[[members]]
+name = "xfwm4"
+requirement = "required"
+
+[[members]]
+name = "xfce4-session"
+requirement = "required"
+
+[[members]]
+name = "xfce4-panel"
+requirement = "required"
+
+[[members]]
+name = "xfdesktop"
+requirement = "required"
+
+[[members]]
+name = "xfce4-settings"
+requirement = "required"
+
+[[members]]
+name = "xfce4-power-manager"
+requirement = "required"
+
+[[members]]
+name = "xfce4-appfinder"
+requirement = "required"
+
+[[members]]
+name = "thunar"
+requirement = "required"
+
+[[members]]
+name = "thunar-volman"
+requirement = "required"
+
+[[members]]
+name = "tumbler"
+requirement = "required"
+
+[[members]]
+name = "xfconf"
+requirement = "required"
+
+[[members]]
+name = "garcon"
+requirement = "required"
+
+[[members]]
+name = "exo"
+requirement = "required"
+
+[[members]]
+name = "libxfce4ui"
+requirement = "required"
+
+[[members]]
+name = "libxfce4util"
+requirement = "required"
+
+[[members]]
+name = "libxfce4windowing"
+requirement = "required"
+
+[[members]]
+name = "xfce4-terminal"
+requirement = "recommended"
+
+[[members]]
+name = "xfce4-notifyd"
+requirement = "recommended"
+
+[[members]]
+name = "xfce4-pulseaudio-plugin"
+requirement = "recommended"
+
+[[members]]
+name = "ristretto"
+requirement = "recommended"
+
+[[members]]
+name = "parole"
+requirement = "recommended"
+
+[[members]]
+name = "xfburn"
+requirement = "recommended"
