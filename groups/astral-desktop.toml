@@ -1,5 +1,5 @@
 name = "astral-desktop"
-version = "4.20.0-11"
+version = "4.20.0-12"
 description = "AstralOS Xfce 4.20 desktop environment"
 
 [[members]]
@@ -182,6 +182,12 @@ requirement = "required"
 [[members]]
 name = "xfdesktop"
 requirement = "required"
+version = "(>= 4.20.3-2)"
+
+[[members]]
+name = "libyaml"
+requirement = "required"
+version = "(>= 0.2.7-1)"
 
 [[members]]
 name = "xfce4-settings"
