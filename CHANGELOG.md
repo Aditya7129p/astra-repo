@@ -4,6 +4,7 @@
 - ast 0.1.1-1
 - ast 0.1.0-1
 - astra-bootscripts 20250827-1
+- astra-desktop-session 1.0-5
 - astra-desktop-session 1.0-4
 - astra-desktop-session 1.0-3
 - astra-desktop-session 1.0-2
