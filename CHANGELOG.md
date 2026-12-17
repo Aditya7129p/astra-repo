@@ -5,6 +5,7 @@
 - ast 0.1.1-1
 - ast 0.1.0-1
 - astra-bootscripts 20250827-1
+- astra-desktop-session 1.0-6
 - astra-desktop-session 1.0-5
 - astra-desktop-session 1.0-4
 - astra-desktop-session 1.0-3
@@ -91,8 +92,10 @@
 - gtk3 3.24.52-1
 - gzip 1.15-1
 - harfbuzz 15.2.0-1
+- hicolor-icon-theme 0.18-1
 - hwdata 0.413-1
 - iana-etc 20261106-1
+- iceauth 1.0.11-1
 - inetutils 2.8-1
 - iproute2 7.3.0-1
 - jinja2 3.1.6-1

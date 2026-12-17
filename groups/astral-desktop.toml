@@ -1,5 +1,5 @@
 name = "astral-desktop"
-version = "4.20.0-5"
+version = "4.20.0-6"
 description = "AstralOS Xfce 4.20 desktop environment"
 
 [[members]]
@@ -32,6 +32,14 @@ requirement = "required"
 
 [[members]]
 name = "adwaita-icon-theme"
+requirement = "required"
+
+[[members]]
+name = "hicolor-icon-theme"
+requirement = "required"
+
+[[members]]
+name = "iceauth"
 requirement = "required"
 
 [[members]]
