@@ -3,18 +3,18 @@ xorg-server (21.1.26-3) stable; urgency=medium
   * Initial AstraOS package built from compiled sources.
   * Version 21.1.26-3.
 
- -- Aditya Pandey <aditya9708p@gmail.com>  Thu, 17 Dec 2026 11:04:24 +0000
+ -- Aditya Pandey <aditya9708p@gmail.com>  Thu, 17 Dec 2026 11:46:58 +0000
 
 xorg-server (21.1.26-2) stable; urgency=medium
 
   * Initial AstraOS package built from compiled sources.
   * Version 21.1.26-2.
 
- -- Aditya Pandey <aditya9708p@gmail.com>  Thu, 17 Dec 2026 11:04:24 +0000
+ -- Aditya Pandey <aditya9708p@gmail.com>  Thu, 17 Dec 2026 11:46:58 +0000
 
 xorg-server (21.1.26-1) stable; urgency=medium
 
   * Initial AstraOS package built from compiled sources.
   * Version 21.1.26-1.
 
- -- Aditya Pandey <aditya9708p@gmail.com>  Thu, 17 Dec 2026 11:04:24 +0000
+ -- Aditya Pandey <aditya9708p@gmail.com>  Thu, 17 Dec 2026 11:46:58 +0000
