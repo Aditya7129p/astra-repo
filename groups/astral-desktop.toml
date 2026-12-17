@@ -1,5 +1,5 @@
 name = "astral-desktop"
-version = "4.20.0-12"
+version = "4.20.0-13"
 description = "AstralOS Xfce 4.20 desktop environment"
 
 [[members]]
@@ -174,6 +174,7 @@ requirement = "required"
 [[members]]
 name = "xfce4-session"
 requirement = "required"
+version = "(>= 4.20.4-2)"
 
 [[members]]
 name = "xfce4-panel"
@@ -188,6 +189,11 @@ version = "(>= 4.20.3-2)"
 name = "libyaml"
 requirement = "required"
 version = "(>= 0.2.7-1)"
+
+[[members]]
+name = "at-spi2-core"
+requirement = "required"
+version = "(>= 2.62.2-2)"
 
 [[members]]
 name = "xfce4-settings"
