@@ -1,5 +1,5 @@
 name = "astral-desktop"
-version = "4.20.0-2"
+version = "4.20.0-3"
 description = "AstralOS Xfce 4.20 desktop environment"
 
 [[members]]
@@ -19,7 +19,19 @@ name = "xf86-input-evdev"
 requirement = "required"
 
 [[members]]
+name = "astra-desktop-session"
+requirement = "required"
+
+[[members]]
+name = "xauth"
+requirement = "required"
+
+[[members]]
 name = "font-util"
+requirement = "required"
+
+[[members]]
+name = "font-misc-misc"
 requirement = "required"
 
 [[members]]
@@ -27,8 +39,84 @@ name = "font-bh-ttf"
 requirement = "required"
 
 [[members]]
+name = "font-bh-type1"
+requirement = "recommended"
+
+[[members]]
 name = "font-adobe-utopia-type1"
 requirement = "recommended"
+
+[[members]]
+name = "font-adobe-100dpi"
+requirement = "recommended"
+
+[[members]]
+name = "font-adobe-75dpi"
+requirement = "recommended"
+
+[[members]]
+name = "font-xfree86-type1"
+requirement = "recommended"
+
+[[members]]
+name = "font-ibm-type1"
+requirement = "recommended"
+
+[[members]]
+name = "font-misc-ethiopic"
+requirement = "optional"
+
+[[members]]
+name = "font-jis-misc"
+requirement = "optional"
+
+[[members]]
+name = "font-daewoo-misc"
+requirement = "optional"
+
+[[members]]
+name = "font-isas-misc"
+requirement = "optional"
+
+[[members]]
+name = "encodings"
+requirement = "recommended"
+
+[[members]]
+name = "font-alias"
+requirement = "recommended"
+
+[[members]]
+name = "setxkbmap"
+requirement = "recommended"
+
+[[members]]
+name = "xrandr"
+requirement = "recommended"
+
+[[members]]
+name = "xdpyinfo"
+requirement = "recommended"
+
+[[members]]
+name = "xsetroot"
+requirement = "recommended"
+
+[[members]]
+name = "xrdb"
+requirement = "recommended"
+
+[[members]]
+name = "xmodmap"
+requirement = "recommended"
+
+[[members]]
+name = "xprop"
+requirement = "recommended"
+
+[[members]]
+name = "xhost"
+requirement = "optional"
 
 [[members]]
 name = "xfwm4"
