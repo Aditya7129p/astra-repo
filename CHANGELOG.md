@@ -74,6 +74,7 @@
 - gawk 5.4.1-1
 - gcc 16.2.0-1
 - gdbm 1.26-1
+- gdk-pixbuf 2.44.8-2
 - gdk-pixbuf 2.44.8-1
 - gettext 1.0-1
 - glib2 2.90.2-1
@@ -113,6 +114,7 @@
 - libevdev 1.14.0-1
 - libexif 0.6.26-1
 - libffi8 3.8.0-1
+- libfontenc 1.1.10-3
 - libfontenc 1.1.10-2
 - libfontenc 1.1.10-1
 - libgcc-dev 16.2.0-1
