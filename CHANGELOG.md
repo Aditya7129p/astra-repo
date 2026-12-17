@@ -4,6 +4,7 @@
 - ast 0.1.1-1
 - ast 0.1.0-1
 - astra-bootscripts 20250827-1
+- astra-desktop-session 1.0-4
 - astra-desktop-session 1.0-3
 - astra-desktop-session 1.0-2
 - astra-desktop-session 1.0-1
@@ -261,6 +262,7 @@
 - xkbcomp 1.5.0-1
 - xkeyboard-config 2.49-1
 - xmodmap 1.0.12-1
+- xorg-server 21.1.26-4
 - xorg-server 21.1.26-3
 - xorg-server 21.1.26-2
 - xorg-server 21.1.26-1
