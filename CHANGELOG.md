@@ -1,5 +1,6 @@
 # AstraOS Package Repository Changelog
 
+- adwaita-icon-theme 51.0-1
 - ast 0.1.2-1
 - ast 0.1.1-1
 - ast 0.1.0-1

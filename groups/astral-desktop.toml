@@ -1,5 +1,5 @@
 name = "astral-desktop"
-version = "4.20.0-4"
+version = "4.20.0-5"
 description = "AstralOS Xfce 4.20 desktop environment"
 
 [[members]]
@@ -28,6 +28,10 @@ requirement = "required"
 
 [[members]]
 name = "gsettings-desktop-schemas"
+requirement = "required"
+
+[[members]]
+name = "adwaita-icon-theme"
 requirement = "required"
 
 [[members]]
