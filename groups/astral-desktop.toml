@@ -1,5 +1,5 @@
 name = "astral-desktop"
-version = "4.20.0-13"
+version = "4.20.0-14"
 description = "AstralOS Xfce 4.20 desktop environment"
 
 [[members]]
@@ -21,7 +21,7 @@ requirement = "required"
 [[members]]
 name = "astra-desktop-session"
 requirement = "required"
-version = "(>= 1.0-10)"
+version = "(>= 1.0-11)"
 
 [[members]]
 name = "lightdm"
@@ -174,7 +174,7 @@ requirement = "required"
 [[members]]
 name = "xfce4-session"
 requirement = "required"
-version = "(>= 4.20.4-2)"
+version = "(>= 4.20.4-3)"
 
 [[members]]
 name = "xfce4-panel"
