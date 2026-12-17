@@ -83,6 +83,7 @@
 - grep 3.12-1
 - groff 1.25.0-1
 - grub 2.16-1
+- gsettings-desktop-schemas 51.0-1
 - gst-plugins-base 1.28.10-1
 - gst-plugins-good 1.28.10-1
 - gstreamer 1.28.10-1
