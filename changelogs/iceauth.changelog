@@ -1,0 +1,6 @@
+iceauth (1.0.11-1) stable; urgency=medium
+
+  * Initial AstraOS package built from compiled sources.
+  * Version 1.0.11-1.
+
+ -- Aditya Pandey <aditya9708p@gmail.com>  Fri, 18 Dec 2026 06:27:16 +0000
