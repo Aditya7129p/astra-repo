@@ -8,6 +8,7 @@
 - ast 0.1.1-1
 - ast 0.1.0-1
 - astra-bootscripts 20250827-1
+- astra-desktop-session 1.0-14
 - astra-desktop-session 1.0-13
 - astra-desktop-session 1.0-12
 - astra-desktop-session 1.0-11
@@ -21,6 +22,7 @@
 - astra-desktop-session 1.0-3
 - astra-desktop-session 1.0-2
 - astra-desktop-session 1.0-1
+- astral-design 1.0-4
 - astral-design 1.0-3
 - astral-design 1.0-2
 - astral-design 1.0-1
@@ -290,10 +292,12 @@
 - xfburn 0.8.0-1
 - xfce4-appfinder 4.20.0-1
 - xfce4-dev-tools 4.20.0-1
+- xfce4-docklike-plugin 0.5.1-1
 - xfce4-notifyd 0.9.7-1
 - xfce4-panel 4.20.8-1
 - xfce4-power-manager 4.20.1-1
 - xfce4-pulseaudio-plugin 0.5.1-1
+- xfce4-session 4.20.4-4
 - xfce4-session 4.20.4-3
 - xfce4-session 4.20.4-2
 - xfce4-session 4.20.4-1
