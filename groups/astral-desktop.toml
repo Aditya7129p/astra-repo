@@ -39,6 +39,11 @@ requirement = "required"
 version = "(>= 1.0-3)"
 
 [[members]]
+name = "gnutls"
+requirement = "required"
+version = "(>= 3.8.14)"
+
+[[members]]
 name = "gdk-pixbuf"
 requirement = "required"
 version = "(>= 2.44.8-5)"

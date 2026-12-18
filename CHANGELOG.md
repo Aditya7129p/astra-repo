@@ -101,6 +101,7 @@
 - glycin 2.2.6-2
 - glycin 2.2.6-1
 - gmp 6.3.0-1
+- gnutls 3.8.14-1
 - gperf 3.3-1
 - grep 3.12-1
 - groff 1.25.0-1
