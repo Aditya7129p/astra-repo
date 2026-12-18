@@ -21,6 +21,7 @@
 - astra-desktop-session 1.0-3
 - astra-desktop-session 1.0-2
 - astra-desktop-session 1.0-1
+- astral-design 1.0-2
 - astral-design 1.0-1
 - at-spi2-core 2.62.2-2
 - at-spi2-core 2.62.2-1
