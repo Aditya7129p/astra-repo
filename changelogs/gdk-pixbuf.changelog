@@ -3,25 +3,32 @@ gdk-pixbuf (2.44.8-5) stable; urgency=medium
   * Initial AstraOS package built from compiled sources.
   * Version 2.44.8-5.
 
- -- Aditya Pandey <aditya9708p@gmail.com>  Fri, 18 Dec 2026 12:31:03 +0000
+ -- Aditya Pandey <aditya9708p@gmail.com>  Fri, 18 Dec 2026 14:03:05 +0000
 
 gdk-pixbuf (2.44.8-4) stable; urgency=medium
 
   * Initial AstraOS package built from compiled sources.
   * Version 2.44.8-4.
 
- -- Aditya Pandey <aditya9708p@gmail.com>  Fri, 18 Dec 2026 12:31:03 +0000
+ -- Aditya Pandey <aditya9708p@gmail.com>  Fri, 18 Dec 2026 14:03:05 +0000
+
+gdk-pixbuf (2.44.8-3) stable; urgency=medium
+
+  * Initial AstraOS package built from compiled sources.
+  * Version 2.44.8-3.
+
+ -- Aditya Pandey <aditya9708p@gmail.com>  Fri, 18 Dec 2026 14:03:05 +0000
 
 gdk-pixbuf (2.44.8-2) stable; urgency=medium
 
   * Initial AstraOS package built from compiled sources.
   * Version 2.44.8-2.
 
- -- Aditya Pandey <aditya9708p@gmail.com>  Fri, 18 Dec 2026 12:31:03 +0000
+ -- Aditya Pandey <aditya9708p@gmail.com>  Fri, 18 Dec 2026 14:03:05 +0000
 
 gdk-pixbuf (2.44.8-1) stable; urgency=medium
 
   * Initial AstraOS package built from compiled sources.
   * Version 2.44.8-1.
 
- -- Aditya Pandey <aditya9708p@gmail.com>  Fri, 18 Dec 2026 12:31:03 +0000
+ -- Aditya Pandey <aditya9708p@gmail.com>  Fri, 18 Dec 2026 14:03:05 +0000

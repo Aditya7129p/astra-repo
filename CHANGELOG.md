@@ -8,6 +8,7 @@
 - ast 0.1.1-1
 - ast 0.1.0-1
 - astra-bootscripts 20250827-1
+- astra-desktop-session 1.0-15
 - astra-desktop-session 1.0-14
 - astra-desktop-session 1.0-13
 - astra-desktop-session 1.0-12
@@ -22,6 +23,7 @@
 - astra-desktop-session 1.0-3
 - astra-desktop-session 1.0-2
 - astra-desktop-session 1.0-1
+- astral-design 1.0-6
 - astral-design 1.0-5
 - astral-design 1.0-4
 - astral-design 1.0-3
@@ -97,6 +99,7 @@
 - gdbm 1.26-1
 - gdk-pixbuf 2.44.8-5
 - gdk-pixbuf 2.44.8-4
+- gdk-pixbuf 2.44.8-3
 - gdk-pixbuf 2.44.8-2
 - gdk-pixbuf 2.44.8-1
 - gettext 1.0-1
@@ -218,9 +221,13 @@
 - lightdm 1.33.1-5
 - lightdm 1.33.1-4
 - lightdm 1.33.1-3
+- lightdm 1.33.1-2
+- lightdm 1.33.1-1
+- lightdm-gtk-greeter 2.0.9-5
 - lightdm-gtk-greeter 2.0.9-4
 - lightdm-gtk-greeter 2.0.9-3
 - lightdm-gtk-greeter 2.0.9-2
+- lightdm-gtk-greeter 2.0.9-1
 - linux 7.3.4-1
 - linux-pam 1.7.3-1
 - m4 1.4.21-1
@@ -298,6 +305,7 @@
 - xfce4-panel 4.20.8-1
 - xfce4-power-manager 4.20.1-1
 - xfce4-pulseaudio-plugin 0.5.1-1
+- xfce4-session 4.20.4-5
 - xfce4-session 4.20.4-4
 - xfce4-session 4.20.4-3
 - xfce4-session 4.20.4-2
