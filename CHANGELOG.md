@@ -22,6 +22,7 @@
 - astra-desktop-session 1.0-3
 - astra-desktop-session 1.0-2
 - astra-desktop-session 1.0-1
+- astral-design 1.0-5
 - astral-design 1.0-4
 - astral-design 1.0-3
 - astral-design 1.0-2

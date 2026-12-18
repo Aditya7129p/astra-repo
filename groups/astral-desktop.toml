@@ -1,5 +1,5 @@
 name = "astral-desktop"
-version = "4.20.0-20"
+version = "4.20.0-21"
 description = "AstralOS Xfce 4.20 desktop environment"
 
 [[members]]
@@ -21,7 +21,7 @@ requirement = "required"
 [[members]]
 name = "astra-desktop-session"
 requirement = "required"
-version = "(>= 1.0-13)"
+version = "(>= 1.0-14)"
 
 [[members]]
 name = "lightdm"
@@ -36,7 +36,12 @@ version = "(>= 2.0.9-4)"
 [[members]]
 name = "astral-design"
 requirement = "required"
-version = "(>= 1.0-3)"
+version = "(>= 1.0-5)"
+
+[[members]]
+name = "xfce4-docklike-plugin"
+requirement = "required"
+version = "(>= 0.5.1)"
 
 [[members]]
 name = "gnutls"
@@ -184,7 +189,7 @@ requirement = "required"
 [[members]]
 name = "xfce4-session"
 requirement = "required"
-version = "(>= 4.20.4-3)"
+version = "(>= 4.20.4-4)"
 
 [[members]]
 name = "xfce4-panel"
